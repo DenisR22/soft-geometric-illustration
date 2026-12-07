@@ -101,3 +101,7 @@ python3 scripts/export_png.py path/to/image.svg --size 800
 ## Growing the series
 
 When you like a new illustration, the agent offers to add it to `references/examples/` with its row in `metaphors.md` and `palette.md`. Every image added gives later runs one more reference to measure against.
+
+## License
+
+[MIT](LICENSE)
