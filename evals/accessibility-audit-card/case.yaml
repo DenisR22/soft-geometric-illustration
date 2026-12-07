@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: accessibility-audit-card
+expected_outcome: |
+  A single-line square SVG at assets/covers/audit-accessibilite.svg, pink accent only, the pink light background #FAECF0 as its first element, passing check_svg.py with no error, built on one concrete metaphor with one ink anomaly; the reply (in French) states the image in one sentence and proposes an alt text, without asking for the family, the image or the background.

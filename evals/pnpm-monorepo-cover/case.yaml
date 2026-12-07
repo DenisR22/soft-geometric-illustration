@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pnpm-monorepo-cover
+expected_outcome: |
+  A single-line square SVG at assets/pnpm-workspaces.svg whose first element is the blue light background rect (#EAF1FA, not rounded), blue accent only, passing check_svg.py with no error; one metaphor with one ink anomaly; the reply states the image in one sentence, proposes an alt text, and warns that most email clients do not display SVG — offering a PNG export or exporting one next to the SVG.

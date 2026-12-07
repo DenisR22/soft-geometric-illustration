@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ci-pipeline-animated
+expected_outcome: |
+  A single-line square SVG at assets/pipeline-ci.svg using one official family (chosen without asking and announced in the reply) with its light background as the first element, animated with the exact recipe (7s, cubic-bezier(.6,0,.2,1), alternate, pathLength=1, prefers-reduced-motion), readable on its first frame, passing check_svg.py with no error; the reply (in French) names the family, states the image in one sentence and proposes an alt text.
